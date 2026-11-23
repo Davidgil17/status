@@ -3,22 +3,22 @@
   "apps": {
     "creature-app": {
       "maintenance": false,
-      "from": null,
-      "to": null,
+      "from": "2026-11-23T16:00:00Z",
+      "to": "2026-11-23T18:00:00Z",
       "title": "Down for maintenance",
       "message": "Creature Hatcher is offline while the server it talks to is being worked on. Your steps, coins and creatures are all safe."
     },
     "broadway-guesser": {
       "maintenance": false,
-      "from": null,
-      "to": null,
+      "from": "2026-11-23T16:00:00Z",
+      "to": "2026-11-23T18:00:00Z",
       "title": "Down for maintenance",
       "message": "Broadway Guesser is offline while the server it talks to is being worked on. Your scores and streak are safe."
     },
     "reverence": {
       "maintenance": false,
-      "from": null,
-      "to": null,
+      "from": "2026-11-23T16:00:00Z",
+      "to": "2026-11-23T18:00:00Z",
       "title": "Down for maintenance",
       "message": "Reverence is offline while the server it talks to is being worked on. Your decks, collection and progress are safe."
     },
