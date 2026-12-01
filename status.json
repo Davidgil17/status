@@ -22,6 +22,13 @@
       "title": "Down for maintenance",
       "message": "Reverence is offline while the server it talks to is being worked on. Your decks, collection and progress are safe."
     },
+    "training": {
+      "maintenance": false,
+      "from": null,
+      "to": null,
+      "title": "Down for maintenance",
+      "message": "Training is offline while the server it runs on is being worked on. Your routines and videos are safe."
+    },
     "test-app": {
       "maintenance": true,
       "from": null,
